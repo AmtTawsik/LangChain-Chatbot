@@ -1,4 +1,4 @@
-# LangChain Chatbot - RunnableBranch & RunnableParallel
+# [LangChain Chatbot - RunnableBranch & RunnableParallel](https://langchain-chatbot-amt.streamlit.app)
 
 This is my assignment project for Phitron where I built a chatbot using LangChain. The main goal was to use RunnableBranch for routing questions to different prompts and RunnableParallel to run things at the same time. I used Groq as the LLM because its free and fast.
 
